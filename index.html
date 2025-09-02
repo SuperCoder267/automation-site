@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SmileCraft Dental Clinic - Professional Dental Care</title>
+    <title>Peachtree Family Dentistry - Professional Dental Care</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -618,6 +618,13 @@
             animation: modalOpen 0.3s ease;
         }
 
+        #toggle-chatbot:hover {
+            transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+            background-color: var(--primary-dark);
+            color: #fff;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+        }
+
         @keyframes modalOpen {
             from { transform: translateY(-50px); opacity: 0; }
             to { transform: translateY(0); opacity: 1; }
@@ -734,7 +741,7 @@
             <nav class="navbar">
                 <a href="#" class="logo">
                     <div class="logo-icon">SC</div>
-                    <div class="logo-text">Smile<span>Craft</span></div>
+                    <div class="logo-text">Peachtree <span>Family Dentistry</span></div>
                 </a>
                 <ul class="nav-links">
                     <li><a href="#home">Home</a></li>
@@ -815,8 +822,8 @@
                     <img src="https://picsum.photos/id/325/600/800" alt="Our Dental Team">
                 </div>
                 <div class="about-text">
-                    <h2>Why Choose SmileCraft?</h2>
-                    <p>With over 15 years of experience, SmileCraft Dental Clinic has been providing exceptional dental care to families in our community. Our team of certified professionals uses the latest technology to ensure you receive the highest quality treatment.</p>
+                    <h2>Why Choose Us?</h2>
+                    <p>With over 15 years of experience, Peachtree Family Dentistry has been providing exceptional dental care to families in our community. Our team of certified professionals uses the latest technology to ensure you receive the highest quality treatment.</p>
                     <div class="features">
                         <div class="feature">
                             <div class="feature-icon">1</div>
@@ -875,7 +882,7 @@
                 </div>
                 <div class="testimonial-card">
                     <div class="testimonial-text">
-                        <p>I was terrified of dental visits, but the team at SmileCraft made me feel completely at ease. Their gentle approach and modern techniques made my root canal virtually painless.</p>
+                        <p>I was terrified of dental visits, but the team at Peachtree Family Dentistry made me feel completely at ease. Their gentle approach and modern techniques made my root canal virtually painless.</p>
                     </div>
                     <div class="testimonial-author">
                         <div class="author-img" style="background: url('https://picsum.photos/id/91/50/50') center/cover;"></div>
@@ -936,7 +943,7 @@
                         <div class="contact-icon">📧</div>
                         <div>
                             <h4>Email</h4>
-                            <p>info@smilecraftdental.com<br>appointments@smilecraftdental.com</p>
+                            <p>info@peachtreefamilydentistry.com<br>appointments@peachtreefamilydentistry.com</p>
                         </div>
                     </div>
                 </div>
@@ -980,7 +987,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-column">
-                    <h3>SmileCraft Dental</h3>
+                    <h3>Peachtree Family Dentistry</h3>
                     <p>Providing exceptional dental care with a personal touch since 2008. Our mission is to help you achieve optimal oral health and a beautiful smile.</p>
                     <div class="social-links">
                         <a href="#" class="social-link">f</a>
@@ -1019,7 +1026,7 @@
                 </div>
             </div>
             <div class="copyright">
-                <p>&copy; 2023 SmileCraft Dental Clinic. All Rights Reserved. | Designed with ❤️ for optimal oral health</p>
+                <p>&copy; 2025 Peachtree Family Dentistry. All Rights Reserved. | Designed with ❤️ for optimal oral health</p>
             </div>
         </div>
     </footer>
@@ -1032,7 +1039,7 @@
                 <span class="close-modal">&times;</span>
             </div>
             <div class="modal-body">
-                <p>Thank you for choosing SmileCraft Dental Clinic! Please fill out the form below and we'll contact you within 24 hours to confirm your appointment.</p>
+                <p>Thank you for choosing Peachtree Family Dentistry! Please fill out the form below and we'll contact you within 24 hours to confirm your appointment.</p>
                 <form id="modal-appointment-form" style="margin-top: 1.5rem;">
                     <div class="form-group">
                         <input type="text" placeholder="Full Name" required>
@@ -1188,14 +1195,13 @@
         });
     </script>
 
-    <!-- AI Chatbot Widget -->
     <div id="chatbot-widget" style="position: fixed; bottom: 20px; right: 20px; width: 350px; height: 500px; z-index: 1000; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 30px rgba(0, 0, 0, 0.2); display: flex; flex-direction: column;">
         <div style="background: var(--primary); color: white; padding: 12px; display: flex; justify-content: space-between; align-items: center;">
             <div style="display: flex; align-items: center;">
-                <div style="background: white; color: var(--primary); width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 10px; font-weight: bold;">SC</div>
-                <span style="font-weight: 600;">SmileCraft Assistant</span>
+                <div style="background: white; color: var(--primary); width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 10px; font-weight: bold;">PD</div>
+                <span style="font-weight: 600;">Chat Assistant</span>
             </div>
-            <div style="cursor: pointer;" id="toggle-chatbot">−</div>
+            <div style="cursor: pointer; font-size:30px;" id="toggle-chatbot">−</div>
         </div>
         <iframe src="https://automation-receptionist.netlify.app" style="width: 100%; height: 100%; border: none; flex-grow: 1;"></iframe>
     </div>
